@@ -1,0 +1,80 @@
+/* Rofi Polkit Agent Theme */
+
+@theme "/dev/null"
+
+* {
+    bg:       #212121;
+    surface:  #292929;
+    fg:       #e0e0e0;
+    muted:    #a0a0a0;
+    accent:   #e95288;
+
+    font: "monospace 11";
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    location: center;
+    anchor: center;
+    width: 600px;
+    padding: 24px;
+    border: 0px;
+    border-radius: 18px;
+    background-color: @bg;
+}
+
+mainbox {
+    orientation: vertical;
+    spacing: 16px;
+    children: [
+        textbox-title,
+        prompt,
+        inputbar,
+        textbox-hint
+    ];
+}
+
+textbox-title {
+    content: "Authentication Required";
+    font: "monospace Bold 14";
+    text-color: @accent;
+    expand: false;
+    padding: 6px 0px;
+}
+
+prompt {
+    enabled: true;
+    expand: false;
+    text-color: @muted;
+    font: "monospace 10";
+    padding: 6px 0px;
+}
+
+inputbar {
+    orientation: horizontal;
+    children: [ entry ];
+    expand: false;
+    padding: 12px;
+    border: 1px;
+    border-color: @accent;
+    border-radius: 10px;
+    background-color: @surface;
+}
+
+entry {
+    expand: true;
+    text-color: @fg;
+    placeholder: "Enter password...";
+    placeholder-color: @muted;
+    vertical-align: 0.5;
+}
+
+textbox-hint {
+    content: "Enter: Confirm    Esc: Cancel";
+    font: "monospace 9";
+    text-color: @muted;
+    horizontal-align: 0.5;
+    expand: false;
+    padding: 6px 0px;
+}

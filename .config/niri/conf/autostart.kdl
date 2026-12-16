@@ -2,13 +2,13 @@
 spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" "LANG"
 
 // Start user systemd services
-spawn-at-startup "systemctl" "--user" "start" "hyprpolkitagent"
 spawn-at-startup "systemctl" "--user" "start" "mpd"
 
 // Other applications
+spawn-at-startup "~/.config/rofi/scripts/rofi-polkit-agent.sh"
 spawn-at-startup "swaybg" "-i" "/home/elysia/Pictures/wall.webp" "-m" "fill"
 spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
 spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
-spawn-at-startup "fcitx5"
+spawn-at-startup "fcitx5" "-d"
 spawn-at-startup "waybar"
 

@@ -1,5 +1,7 @@
 /* Rofi Clipboard History Theme */
 
+@theme "/dev/null"
+
 * {
     bg0:    #212121F2;
     bg3:    #EC407AF2;

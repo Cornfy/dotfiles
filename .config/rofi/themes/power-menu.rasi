@@ -1,4 +1,6 @@
-/* Rofi Power Menu Theme - Based on rounded-pink-dark */
+/* Rofi Power Menu Theme */
+
+@theme "/dev/null"
 
 * {
     bg0:    #212121F2;

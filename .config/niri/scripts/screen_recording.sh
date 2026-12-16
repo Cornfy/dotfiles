@@ -4,8 +4,6 @@ basepath="$HOME/Videos/Recording"
 output="$basepath/VID_$(date '+%Y%m%d_%H%M%S_%3N').mp4"
 
 mkdir -p "$basepath"
-command -v gpu-screen-recorder >/dev/null || { echo "错误：gpu-screen-recorder 未找到。请安装 gpu-screen-recorder 包。" >&2; exit 1; }
-command -v notify-send >/dev/null || { echo "错误：notify-send 未找到。请安装 libnotify 包。" >&2; exit 1; }
 
 hevc_recorder() {
 	# 参数 $1 代表编码器类型：传入 "gpu" 使用显卡硬件，传入 "cpu" 使用处理器软件编码
@@ -34,10 +32,10 @@ hevc_recorder() {
 		# ----------------------------------------------------------------------
 		gpu-screen-recorder \
 			-w screen \
-			-f 60 \
+			-f 30 \
 			-encoder "$mode" \
 			-k hevc \
-			-q very_high \
+			-q high \
 			-a "default_output" \
 			-ac aac \
 			-ab 128k \

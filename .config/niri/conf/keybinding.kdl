@@ -14,12 +14,12 @@ binds {
     Mod+Shift+Slash		{ show-hotkey-overlay; }
 
     // Quit niri.
-    Mod+Escape			hotkey-overlay-title="Power Menu: Shell Script on Rofi" { spawn-sh "~/.config/rofi/scripts/power-menu.sh"; }
+    Mod+Escape			hotkey-overlay-title="Power Menu: Shell Script on Rofi" { spawn "~/.config/rofi/scripts/power-menu.sh"; }
     Ctrl+Alt+Delete		{ quit; }
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
-    Mod+Return			hotkey-overlay-title="Open a Terminal: foot" { spawn "foot"; }
-    Mod+R			hotkey-overlay-title="Run an Application: rofi" { spawn-sh "~/.config/rofi/scripts/launch_rofi.sh"; }
+    Mod+Return			hotkey-overlay-title="Open a Terminal: Foot" { spawn "foot"; }
+    Mod+R			hotkey-overlay-title="Run an Application: Rofi" { spawn "~/.config/rofi/scripts/launch-rofi.sh"; }
     Mod+Y			hotkey-overlay-title="Open a Tui File Manager: Yazi" { spawn "foot" "-e" "yazi"; }
     Mod+E			hotkey-overlay-title="Open a File Manager: Thunar" { spawn "thunar"; }
     Mod+O			hotkey-overlay-title="Open a Web Browser: Firefox" { spawn "firefox"; }
@@ -31,10 +31,13 @@ binds {
     Alt+Print			{ screenshot-window; }
 
     // Screen Recording
-    Mod+V			hotkey-overlay-title="Screen Recorder: Shell Script on Rofi" { spawn-sh "~/.config/niri/scripts/screen_recording.sh"; }
+    Mod+V			hotkey-overlay-title="Screen Recorder: Shell Script on GPU Screen Recorder" { spawn "~/.config/niri/scripts/screen_recording.sh"; }
 
     // Clipboard Manager
-    Mod+B			hotkey-overlay-title="Clipboard Manager: Shell Script on Rofi" { spawn-sh "~/.config/rofi/scripts/clipboard-manager.sh"; }
+    Mod+B			hotkey-overlay-title="Clipboard Manager: Shell Script on Rofi" { spawn "~/.config/rofi/scripts/clipboard-manager.sh"; }
+
+    // Iwd WiFi Manager
+    Mod+I 		hotkey-overlay-title="Iwd WiFi Manager: Shell Script on Rofi" { spawn "~/.config/rofi/scripts/iwd-manager.sh"; }
 
     // Powers off the monitors. To turn them back on, do any input like
     // moving the mouse or pressing any other key.

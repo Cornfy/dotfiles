@@ -4,7 +4,7 @@
     "height": 30,
     "modules-left": ["custom/launcher", "tray", "clock", "custom/mpc", "custom/network_traffic"],
     "modules-center": ["niri/window"],
-    "modules-right": ["custom/clipboard", "custom/toggle_dark", "temperature", "cpu", "memory", "network", "bluetooth", "backlight", "pulseaudio", "battery" , "custom/power"],
+    "modules-right": ["custom/clipboard", "custom/toggle_dark", "temperature", "cpu", "memory", "network", "bluetooth", "pulseaudio", "battery" , "custom/power"],
 
  // Modules configuration
 
@@ -96,7 +96,7 @@
         "format-wifi": "   {essid}",
         "format-ethernet": "   {ifname}: {ipaddr}/{cidr}",
         "format-disconnected": "⚠  Disconnected",
-        "on-click": "$TERM -e impala"
+        "on-click": "~/.config/rofi/scripts/iwd-manager.sh"
     },
 
     "bluetooth": {
@@ -150,7 +150,7 @@
 
     "custom/power": {
       	"format":"⏻ ",
-       	"on-click": "~/.config/rofi/scripts/power-menu.sh",
+      	"on-click": "~/.config/rofi/scripts/power-menu.sh",
       	"tooltip": false
     }
 

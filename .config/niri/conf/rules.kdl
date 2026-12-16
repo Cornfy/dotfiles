@@ -27,12 +27,23 @@ window-rule {
 }
 
 window-rule {
+    match app-id="(?i)swayimg"
+    opacity 1.0
+}
+
+window-rule {
+    match app-id="(?i)loupe"
+    opacity 1.0
+}
+
+window-rule {
     match app-id="(?i)mpv"
     opacity 1.0
 }
 
 window-rule {
-    match app-id="pitfall.exe"
+    match app-id="(?i)pitfall.exe"
+    match title="探宝奇兵"
     opacity 1.0
 }
 

@@ -1,0 +1,130 @@
+/* Rofi Wi-Fi Manager */
+
+@theme "/dev/null"
+
+* {
+    bg:         #212121F2;
+    surface:    #2A2A2A;
+    muted:      #969696;
+    fg:         #E6E6E6;
+    accent:     #EC407AF2;
+
+    font: "monospace 12";
+
+    background-color: transparent;
+    text-color: @fg;
+
+    margin: 0px;
+    padding: 0px;
+    spacing: 0px;
+}
+
+window {
+    location: center;
+    anchor: center;
+
+    width: 760px;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 24px;
+
+    background-color: @bg;
+}
+
+mainbox {
+    padding: 20px;
+    spacing: 10px;
+
+    children: [
+        textbox-title,
+        message,
+        inputbar,
+        listview,
+        textbox-hint
+    ];
+}
+
+textbox-title {
+    content: "Wireless Networks";
+    font: "monospace Bold 16";
+    text-color: @accent;
+    expand: false;
+    padding: 4px 0px;
+}
+
+message {
+    background-color: transparent;
+}
+
+textbox {
+    text-color: @muted;
+    padding: 4px 0px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+
+    background-color: @surface;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 12px;
+
+    padding: 10px 14px;
+    spacing: 12px;
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    placeholder: "Search networks...";
+    placeholder-color: @muted;
+    text-color: @fg;
+}
+
+listview {
+    columns: 1;
+    lines: 9;
+    fixed-height: false;
+    scrollbar: false;
+    spacing: 3px;
+}
+
+element {
+    children: [ element-text ];
+    padding: 7px 12px;
+    border-radius: 12px;
+}
+
+element normal normal,
+element alternate normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected normal,
+element selected active,
+element selected urgent {
+    background-color: @accent;
+    text-color: #FFFFFF;
+}
+
+element-text {
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+textbox-hint {
+    content: "Enter: Select    Alt+R: Refresh    Esc: Close";
+    font: "monospace 10";
+    text-color: @muted;
+    horizontal-align: 0.5;
+    expand: false;
+    padding: 6px 0px;
+}
+
+
+error-message {
+    padding: 24px;
+}
