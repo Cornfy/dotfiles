@@ -104,7 +104,7 @@
         "format-disabled": "  Off",
         "format-connected": "  {device_alias}",
         "tooltip-format": "{num_connections}  connected",
-        "on-click": "$TERM -e bluetui"
+        "on-click": "~/.config/rofi/scripts/bluetooth-manager.sh"
     },
 
     "custom/network_traffic": {

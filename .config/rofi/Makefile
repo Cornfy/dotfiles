@@ -4,10 +4,12 @@ CFLAGS ?= -Os -Wall -Wextra
 .DEFAULT_GOAL := all
 
 TARGETS := bin/rofi-polkit-agent \
-           bin/rofi-iwd
+           bin/rofi-iwd \
+           bin/rofi-bluetooth
 
 bin/rofi-polkit-agent: PKGS := polkit-agent-1 gio-2.0
 bin/rofi-iwd: PKGS := gio-2.0
+bin/rofi-bluetooth: PKGS := gio-2.0
 
 all: $(TARGETS)
 
